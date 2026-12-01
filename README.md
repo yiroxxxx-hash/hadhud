@@ -13,7 +13,7 @@ classement factions (écart avec la faction au-dessus et en dessous) et classeme
 |---|---|
 | K | éditeur : glisser les HUD, molette = taille, clic droit = masquer/afficher |
 | U | remettre la session à zéro |
-| J | envoie `/topfarm` (met à jour le HUD factions) |
+| J | envoie `/f top` (met à jour le HUD factions) |
 | N | envoie `/jobs`, lit le profil, referme le menu (met à jour le HUD métier) |
 | M | change la période du HUD farmeurs (semaine / jour / mois) |
 | G | mode debug : affiche dans le chat les messages d'actionbar reçus (pour diagnostiquer) |
