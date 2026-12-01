@@ -1,0 +1,9 @@
+{
+  "category.hadhud": "Hadaria HUD",
+  "key.hadhud.edit": "Déplacer les HUD",
+  "key.hadhud.reset": "Remettre la session à zéro",
+  "key.hadhud.factions": "Actualiser le classement factions (/topfarm)",
+  "key.hadhud.menus": "Actualiser métier + classement farmeurs",
+  "key.hadhud.period": "Classement farmeurs : changer de période",
+  "key.hadhud.debug": "Debug: afficher les messages recus"
+}

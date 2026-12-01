@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hadhud",
+  "version": "${version}",
+  "name": "Hadaria HUD",
+  "description": "HUD session farm, métier, classement factions et classement farmeurs pour Hadaria.",
+  "authors": ["Claude"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["fr.hadhud.HadHudMod"]
+  },
+  "mixins": ["hadhud.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.19.4",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

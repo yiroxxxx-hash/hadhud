@@ -1,0 +1,9 @@
+{
+  "category.hadhud": "Hadaria HUD",
+  "key.hadhud.edit": "Edit HUD positions",
+  "key.hadhud.reset": "Reset farm session",
+  "key.hadhud.factions": "Refresh faction ranking (/topfarm)",
+  "key.hadhud.menus": "Refresh job + farmers menus",
+  "key.hadhud.period": "Farmers ranking: change period",
+  "key.hadhud.debug": "Debug: print received messages"
+}

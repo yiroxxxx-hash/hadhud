@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "fr.hadhud.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["ClientPlayerInteractionManagerMixin", "InGameHudMixin", "ChatHudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
